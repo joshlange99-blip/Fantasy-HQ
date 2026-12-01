@@ -1,7 +1,11 @@
 {
- "asOf": "2026-11-24",
+ "asOf": "2026-12-01",
  "draftClass": 2027,
  "updates": [
+  {
+   "date": "2026-12-01",
+   "text": "Rivalry-week refresh. Risers: Amare Thomas (70 to 50), Jamari Johnson (32 to 24), Jackson Harris (32 to 26), KJ Duff (40 to 34) and Drew Mestemaker (now 3 after a 34-TD regular season); Jeremiah Smith set the Big Ten receiving TD record. Fallers: Austin Simmons (reportedly re-signed with Missouri, 70 to 120), Dante Moore (18 to 32), Chambliss (28 to 36), Cam Coleman (30 to 38) and Julian Sayin (arm injury). Added Boise State RB Dylan Riley."
+  },
   {
    "date": "2026-11-24",
    "text": "Week 13 refresh. Risers: LaNorris Sellers (70 to 24), Luke Reynolds (105 to 55), Nick Marsh (55 to 22), Darian Mensah (28 to 12) and Jadan Baugh, now RB1. Fallers: Eric Singleton Jr., Cam Coleman, Kewan Lacy (season-ending shoulder injury) and KJ Duff (ankle surgery); Arch Manning and Austin Simmons may return to school. Added Jackson Harris, Amare Thomas, Isaac Brown, Wayshawn Parker, LJ Martin, Terrance Carter Jr. and Willie Rodriguez."
@@ -20,8 +24,8 @@
    "ht": "6-4",
    "wt": 222,
    "pick": 1,
-   "prod": 98,
-   "note": "2026: 80 catches, 1,317 yards, 15 TD through 10 games. Top overall prospect on most boards."
+   "prod": 99,
+   "note": "Set Ohio State and Big Ten single-season records with 20 receiving TD; 8 catches, 90 yards, 3 TD in the 45-0 win over Michigan."
   },
   {
    "id": "cbecker",
@@ -41,7 +45,7 @@
    "school": "Indiana",
    "ht": "6-3",
    "wt": 203,
-   "pick": 22,
+   "pick": 19,
    "prod": 75,
    "note": "Michigan State transfer who has climbed into first-round range on several boards this fall."
   },
@@ -52,7 +56,7 @@
    "school": "Texas",
    "ht": "6-3",
    "wt": 204,
-   "pick": 30,
+   "pick": 38,
    "prod": 70,
    "note": "Quiet first year at Texas: 24 catches, 425 yards, 7 TD in nine games. Has slipped toward the late first/second round."
   },
@@ -63,7 +67,7 @@
    "school": "LSU",
    "ht": "6-2",
    "wt": 202,
-   "pick": 32,
+   "pick": 26,
    "prod": 72,
    "note": "Started at Stanford and Hawaii before LSU; rose into first-round range this fall."
   },
@@ -74,7 +78,7 @@
    "school": "Arizona State",
    "ht": "6-5",
    "wt": 217,
-   "pick": 35,
+   "pick": 30,
    "prod": 80,
    "note": "Boston College transfer and a steady riser; now projected late first to second round."
   },
@@ -85,7 +89,7 @@
    "school": "Rutgers",
    "ht": "6-6",
    "wt": 225,
-   "pick": 40,
+   "pick": 34,
    "prod": 76,
    "note": "Out for the rest of 2026 after high ankle surgery; expected back for pre-draft work in January."
   },
@@ -118,9 +122,9 @@
    "school": "Houston",
    "ht": "",
    "wt": null,
-   "pick": 70,
+   "pick": 50,
    "prod": 74,
-   "note": "Projected Round 2-3."
+   "note": "Had 59 catches, 906 yards and 10 TD in his first Houston season (2025); now showing up in late-first and second-round mocks."
   },
   {
    "id": "dalexander",
@@ -209,6 +213,17 @@
    "pick": 60,
    "prod": 84,
    "note": "Shot in the leg in May; returned Oct. 31. Ran for 1,649 yards and 16 TD in 2025. Some project a return to school."
+  },
+  {
+   "id": "driley",
+   "name": "Dylan Riley",
+   "pos": "RB",
+   "school": "Boise State",
+   "ht": "5-10",
+   "wt": 203,
+   "pick": 70,
+   "prod": 86,
+   "note": "2026 regular season: 1,468 rushing yards, 14 TD, 6.4 per carry, plus 27 catches for 345 yards."
   },
   {
    "id": "wparker",
@@ -305,9 +320,9 @@
    "school": "Oklahoma State",
    "ht": "6-3",
    "wt": 215,
-   "pick": 4,
-   "prod": 90,
-   "note": "2026: 3,533 yards, 30 TD, 11 INT through 11 games. QB1 or QB2 on most boards."
+   "pick": 3,
+   "prod": 92,
+   "note": "2026 regular season: 65.7%, 3,926 yards, 34 TD, 11 INT in 12 games. QB1 in most late-November mocks."
   },
   {
    "id": "cjcarr",
@@ -316,7 +331,7 @@
    "school": "Notre Dame",
    "ht": "6-3",
    "wt": 210,
-   "pick": 5,
+   "pick": 6,
    "prod": 86,
    "note": "2026: 67.7%, 2,697 yards, 24 TD, 3 INT. Has pushed for QB1 in recent mocks."
   },
@@ -327,9 +342,9 @@
    "school": "Miami",
    "ht": "6-3",
    "wt": 205,
-   "pick": 12,
+   "pick": 14,
    "prod": 92,
-   "note": "2026: 75.4%, 3,317 yards, 29 TD, 4 INT. Moved into the top-15 range on several boards."
+   "note": "2026: very efficient (FBS-leading completion rate for much of the year), but recent mock ranges run from the top 10 to the late first."
   },
   {
    "id": "dmoore",
@@ -338,9 +353,9 @@
    "school": "Oregon",
    "ht": "6-3",
    "wt": 206,
-   "pick": 18,
+   "pick": 32,
    "prod": 74,
-   "note": "Concussion vs. USC ended his 2026 after four games; unclear whether he declares."
+   "note": "Missed the rest of 2026 after a Week 4 concussion at USC; most recent mocks have him late first to Round 2."
   },
   {
    "id": "lsellers",
@@ -349,7 +364,7 @@
    "school": "South Carolina",
    "ht": "6-3",
    "wt": 238,
-   "pick": 24,
+   "pick": 22,
    "prod": 82,
    "note": "2026: 2,187 passing yards, 17 TD, 8 INT plus 661 rushing yards and 7 TD. Big riser into Round 1."
   },
@@ -360,9 +375,9 @@
    "school": "Ole Miss",
    "ht": "6-0",
    "wt": 208,
-   "pick": 28,
+   "pick": 36,
    "prod": 80,
-   "note": "Up-and-down 2026; will turn 25 in August 2027."
+   "note": "Hot start cooled in October and November; missing from several recent first-round mocks. Turns 25 in August 2027."
   },
   {
    "id": "amanning",
@@ -382,9 +397,9 @@
    "school": "Ohio State",
    "ht": "6-1",
    "wt": 208,
-   "pick": 50,
+   "pick": 60,
    "prod": 80,
-   "note": "Very efficient starter throwing to Jeremiah Smith."
+   "note": "Hurt his throwing arm against Indiana in October and has not played since; Ohio State finished 8-4."
   },
   {
    "id": "asimmons",
@@ -393,9 +408,9 @@
    "school": "Missouri",
    "ht": "6-4",
    "wt": 220,
-   "pick": 70,
+   "pick": 120,
    "prod": 72,
-   "note": "Lefty with top-QB tools, but widely expected to return to Missouri for 2027."
+   "note": "ESPN reported Nov. 6 that Missouri re-signed him for 2027; likely off the board once return decisions are final."
   },
   {
    "id": "jmaiava",
@@ -415,7 +430,7 @@
    "school": "LSU",
    "ht": "6-7",
    "wt": 240,
-   "pick": 28,
+   "pick": 27,
    "prod": 70,
    "note": "Big target with 12 contested catches in 2025; TE1 or TE2 on most boards."
   },
@@ -426,7 +441,7 @@
    "school": "Oregon",
    "ht": "6-5",
    "wt": 257,
-   "pick": 32,
+   "pick": 24,
    "prod": 74,
    "note": "Most NFL-ready TE per many evaluators; tough after the catch."
   },
