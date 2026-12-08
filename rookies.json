@@ -1,7 +1,11 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-08",
  "draftClass": 2027,
  "updates": [
+  {
+   "date": "2026-12-08",
+   "text": "Championship-week refresh. Risers: Austin Simmons (declared for the draft, 120 to 15), Luke Reynolds (55 to 32), Ryan Coleman-Williams (58 to 35), Reed Harris (30 to 18) and Darian Mensah (14 to 8); CJ Carr moves to QB1 at 3. Fallers: Arch Manning (30 to 50), Cam Coleman (38 to 45), Nick Marsh (19 to 26), Ahmad Hardy and Isaac Brown (knee injury). Added UCLA RB Wayne Knight, Big Ten title game MVP."
+  },
   {
    "date": "2026-12-01",
    "text": "Rivalry-week refresh. Risers: Amare Thomas (70 to 50), Jamari Johnson (32 to 24), Jackson Harris (32 to 26), KJ Duff (40 to 34) and Drew Mestemaker (now 3 after a 34-TD regular season); Jeremiah Smith set the Big Ten receiving TD record. Fallers: Austin Simmons (reportedly re-signed with Missouri, 70 to 120), Dante Moore (18 to 32), Chambliss (28 to 36), Cam Coleman (30 to 38) and Julian Sayin (arm injury). Added Boise State RB Dylan Riley."
@@ -25,7 +29,7 @@
    "wt": 222,
    "pick": 1,
    "prod": 99,
-   "note": "Set Ohio State and Big Ten single-season records with 20 receiving TD; 8 catches, 90 yards, 3 TD in the 45-0 win over Michigan."
+   "note": "Finished the regular season with 94 catches, 1,572 yards and a Big Ten-record 20 TD; Heisman front-runner."
   },
   {
    "id": "cbecker",
@@ -36,7 +40,7 @@
    "wt": 207,
    "pick": 7,
    "prod": 88,
-   "note": "2026: 53 catches, 950 yards, 10 TD (17.9 per catch). Now WR2 on several boards."
+   "note": "2026: 64 catches, 1,246 yards, 13 TD in the regular season; caught a TD in Indiana's 31-21 Big Ten title win over UCLA."
   },
   {
    "id": "nmarsh",
@@ -45,9 +49,9 @@
    "school": "Indiana",
    "ht": "6-3",
    "wt": 203,
-   "pick": 19,
-   "prod": 75,
-   "note": "Michigan State transfer who has climbed into first-round range on several boards this fall."
+   "pick": 26,
+   "prod": 74,
+   "note": "2026: 48 catches, 846 yards, 10 TD; Indiana won the Big Ten title. Mock range has drifted toward the late first."
   },
   {
    "id": "ccoleman",
@@ -56,9 +60,9 @@
    "school": "Texas",
    "ht": "6-3",
    "wt": 204,
-   "pick": 38,
-   "prod": 70,
-   "note": "Quiet first year at Texas: 24 catches, 425 yards, 7 TD in nine games. Has slipped toward the late first/second round."
+   "pick": 45,
+   "prod": 66,
+   "note": "Down year at Texas (28 catches, 462 yards, 8 TD); dropped out of several first-round mocks and may return to school."
   },
   {
    "id": "jharris",
@@ -67,9 +71,9 @@
    "school": "LSU",
    "ht": "6-2",
    "wt": 202,
-   "pick": 26,
+   "pick": 22,
    "prod": 72,
-   "note": "Started at Stanford and Hawaii before LSU; rose into first-round range this fall."
+   "note": "2026: 61 catches, 925 yards, 9 TD after a slow start; projected in the late teens to mid-20s."
   },
   {
    "id": "rharris",
@@ -78,9 +82,9 @@
    "school": "Arizona State",
    "ht": "6-5",
    "wt": 217,
-   "pick": 30,
-   "prod": 80,
-   "note": "Boston College transfer and a steady riser; now projected late first to second round."
+   "pick": 18,
+   "prod": 84,
+   "note": "2026: 82 catches, 1,332 yards, 13 TD; now WR3 on several boards and in mid-first-round mocks."
   },
   {
    "id": "kjduff",
@@ -89,9 +93,9 @@
    "school": "Rutgers",
    "ht": "6-6",
    "wt": 225,
-   "pick": 34,
+   "pick": 32,
    "prod": 76,
-   "note": "Out for the rest of 2026 after high ankle surgery; expected back for pre-draft work in January."
+   "note": "Had 45 catches, 774 yards, 9 TD in eight games before high ankle surgery; expected back for pre-draft work in January."
   },
   {
    "id": "wyoung",
@@ -100,9 +104,9 @@
    "school": "Oklahoma State",
    "ht": "6-0",
    "wt": 195,
-   "pick": 55,
+   "pick": 42,
    "prod": 84,
-   "note": "North Texas transfer (2025: 1,264 yards, 10 TD); moving up into Round 2 projections."
+   "note": "North Texas transfer now showing up as a late-first to second-round pick in recent mocks."
   },
   {
    "id": "rcw",
@@ -111,9 +115,9 @@
    "school": "Alabama",
    "ht": "6-0",
    "wt": 184,
-   "pick": 58,
+   "pick": 35,
    "prod": 72,
-   "note": "Formerly Ryan Williams. Projected Day 2; staying healthy has been the question."
+   "note": "Formerly Ryan Williams. 2026: 38 catches, 564 yards, 6 TD; back in some first-round mocks, though drops remain a concern."
   },
   {
    "id": "athomas",
@@ -168,7 +172,7 @@
    "wt": 214,
    "pick": 85,
    "prod": 66,
-   "note": "Former five-star; ball security remains the knock and projections range from Round 2 to Day 3."
+   "note": "Caught a 20-yard TD in the SEC title game loss to Georgia; ball security remains the knock."
   },
   {
    "id": "esingleton",
@@ -188,9 +192,9 @@
    "school": "Florida",
    "ht": "6-1",
    "wt": 228,
-   "pick": 26,
-   "prod": 88,
-   "note": "2026: 981 rushing yards, 16 TD through 11 games. Now RB1 on several boards."
+   "pick": 24,
+   "prod": 89,
+   "note": "2026: 1,058 rushing yards and 17 TD; the consensus RB1 and the only back in most first-round mocks."
   },
   {
    "id": "klacy",
@@ -201,7 +205,7 @@
    "wt": null,
    "pick": 50,
    "prod": 80,
-   "note": "Dislocated shoulder Oct. 24 and expected to miss the rest of 2026 (388 yards, 5 TD in six games). Led FBS with 24 rushing TD in 2025."
+   "note": "Had season-ending shoulder surgery in November after six games (388 yards, 5 TD). Led FBS with 24 rushing TD in 2025."
   },
   {
    "id": "ahardy",
@@ -210,9 +214,9 @@
    "school": "Missouri",
    "ht": "5-10",
    "wt": 206,
-   "pick": 60,
+   "pick": 75,
    "prod": 84,
-   "note": "Shot in the leg in May; returned Oct. 31. Ran for 1,649 yards and 16 TD in 2025. Some project a return to school."
+   "note": "Returned from a May gunshot wound for the final five games but had just 16 carries; a return to school looks likely."
   },
   {
    "id": "driley",
@@ -223,7 +227,7 @@
    "wt": 203,
    "pick": 70,
    "prod": 86,
-   "note": "2026 regular season: 1,468 rushing yards, 14 TD, 6.4 per carry, plus 27 catches for 345 yards."
+   "note": "2026 regular season: 1,473 rushing yards, 14 TD, 6.4 per carry, plus 27 catches for 345 yards."
   },
   {
    "id": "wparker",
@@ -243,9 +247,9 @@
    "school": "BYU",
    "ht": "6-2",
    "wt": 225,
-   "pick": 90,
+   "pick": 80,
    "prod": 74,
-   "note": "Big back projected Day 2-3."
+   "note": "Big back who has climbed to RB2-RB4 on recent boards; projected Day 2."
   },
   {
    "id": "ibrown",
@@ -254,9 +258,9 @@
    "school": "Louisville",
    "ht": "5-9",
    "wt": 190,
-   "pick": 95,
+   "pick": 100,
    "prod": 82,
-   "note": "Averaged 8.8 yards per carry in 2025; explosive Day 2 candidate."
+   "note": "Suffered a non-contact knee injury in the regular-season finale vs. Kentucky; severity not yet known."
   },
   {
    "id": "nfrazier",
@@ -265,9 +269,9 @@
    "school": "Georgia",
    "ht": "5-10",
    "wt": 208,
-   "pick": 100,
+   "pick": 85,
    "prod": 70,
-   "note": "Power plus open-field speed; durability is the main question. Day 2-3 projection."
+   "note": "Now RB2-RB3 on several boards; durability is the main question."
   },
   {
    "id": "rbrown",
@@ -320,9 +324,9 @@
    "school": "Oklahoma State",
    "ht": "6-3",
    "wt": 215,
-   "pick": 3,
+   "pick": 4,
    "prod": 92,
-   "note": "2026 regular season: 65.7%, 3,926 yards, 34 TD, 11 INT in 12 games. QB1 in most late-November mocks."
+   "note": "2026: 3,926 yards, 34 TD, 11 INT for 8-4 Oklahoma State; has said he is still deciding on the draft and the bowl game."
   },
   {
    "id": "cjcarr",
@@ -331,9 +335,9 @@
    "school": "Notre Dame",
    "ht": "6-3",
    "wt": 210,
-   "pick": 6,
+   "pick": 3,
    "prod": 86,
-   "note": "2026: 67.7%, 2,697 yards, 24 TD, 3 INT. Has pushed for QB1 in recent mocks."
+   "note": "11-1 regular season: 2,966 yards, 27 TD, 4 INT; now QB1 in several early-December mocks."
   },
   {
    "id": "dmensah",
@@ -342,9 +346,9 @@
    "school": "Miami",
    "ht": "6-3",
    "wt": 205,
-   "pick": 14,
-   "prod": 92,
-   "note": "2026: very efficient (FBS-leading completion rate for much of the year), but recent mock ranges run from the top 10 to the late first."
+   "pick": 8,
+   "prod": 93,
+   "note": "Led FBS in completion rate (75.1%) with 3,748 yards, 34 TD, 4 INT; went 28 of 32 for 222 yards and 2 TD in the 34-31 ACC title loss to Wake Forest."
   },
   {
    "id": "dmoore",
@@ -353,9 +357,9 @@
    "school": "Oregon",
    "ht": "6-3",
    "wt": 206,
-   "pick": 32,
+   "pick": 26,
    "prod": 74,
-   "note": "Missed the rest of 2026 after a Week 4 concussion at USC; most recent mocks have him late first to Round 2."
+   "note": "Season ended by a September concussion (926 yards, 9 TD, 0 INT); mock ranges run from the mid-first to Round 2 if he declares."
   },
   {
    "id": "lsellers",
@@ -364,9 +368,9 @@
    "school": "South Carolina",
    "ht": "6-3",
    "wt": 238,
-   "pick": 22,
+   "pick": 28,
    "prod": 82,
-   "note": "2026: 2,187 passing yards, 17 TD, 8 INT plus 661 rushing yards and 7 TD. Big riser into Round 1."
+   "note": "2026: 2,312 passing yards, 18 TD, 8 INT plus 777 rushing yards and 8 TD; some evaluators think another college season would help."
   },
   {
    "id": "tchambliss",
@@ -375,9 +379,9 @@
    "school": "Ole Miss",
    "ht": "6-0",
    "wt": 208,
-   "pick": 36,
+   "pick": 40,
    "prod": 80,
-   "note": "Hot start cooled in October and November; missing from several recent first-round mocks. Turns 25 in August 2027."
+   "note": "2026: 3,090 yards, 26 TD, 9 INT. Missing from most first-round mocks; turns 25 in August 2027."
   },
   {
    "id": "amanning",
@@ -386,9 +390,9 @@
    "school": "Texas",
    "ht": "6-4",
    "wt": 222,
-   "pick": 30,
-   "prod": 75,
-   "note": "2026: 2,485 yards, 21 TD, 10 INT. Stock has dipped; a return to school or transfer is possible."
+   "pick": 50,
+   "prod": 74,
+   "note": "Threw for 194 yards, a TD and an INT and ran for a TD in the 34-17 SEC title loss to Georgia; widely expected to return to college or transfer."
   },
   {
    "id": "jsayin",
@@ -408,9 +412,9 @@
    "school": "Missouri",
    "ht": "6-4",
    "wt": 220,
-   "pick": 120,
-   "prod": 72,
-   "note": "ESPN reported Nov. 6 that Missouri re-signed him for 2027; likely off the board once return decisions are final."
+   "pick": 15,
+   "prod": 80,
+   "note": "Reversed course and is declaring for the 2027 draft (reported Dec. 7) after 3,078 yards, 28 TD and 6 INT in his first full season as a starter."
   },
   {
    "id": "jmaiava",
@@ -430,9 +434,9 @@
    "school": "LSU",
    "ht": "6-7",
    "wt": 240,
-   "pick": 27,
+   "pick": 28,
    "prod": 70,
-   "note": "Big target with 12 contested catches in 2025; TE1 or TE2 on most boards."
+   "note": "Missed four games with a September knee injury; finished with 47 catches, 569 yards, 4 TD."
   },
   {
    "id": "jjohnson",
@@ -443,7 +447,7 @@
    "wt": 257,
    "pick": 24,
    "prod": 74,
-   "note": "Most NFL-ready TE per many evaluators; tough after the catch."
+   "note": "2026: 39 catches, 458 yards, 4 TD in 10 games; TE1 on several boards."
   },
   {
    "id": "lreynolds",
@@ -452,9 +456,9 @@
    "school": "Virginia Tech",
    "ht": "6-4",
    "wt": 250,
-   "pick": 55,
-   "prod": 66,
-   "note": "Penn State transfer and the fastest-rising TE this fall; now a Round 2 projection."
+   "pick": 32,
+   "prod": 74,
+   "note": "Led the nation in TE targets (97) with 75 catches, 718 yards and 7 TD; now in some first-round mocks."
   },
   {
    "id": "tcarter",
@@ -510,6 +514,17 @@
    "pick": 200,
    "prod": 58,
    "note": "Big in-line tight end with heavy snap experience; unranked on most boards."
+  },
+  {
+   "id": "wknight",
+   "name": "Wayne Knight",
+   "pos": "RB",
+   "school": "UCLA",
+   "ht": "5-7",
+   "wt": 193,
+   "pick": 100,
+   "prod": 80,
+   "note": "James Madison transfer with about 1,000 rushing yards and 14 TD in 2026; Big Ten title game MVP (116 yards, TD) despite UCLA's loss."
   }
  ]
 }
