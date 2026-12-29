@@ -1,7 +1,11 @@
 {
- "asOf": "2026-12-22",
+ "asOf": "2026-12-29",
  "draftClass": 2027,
  "updates": [
+  {
+   "date": "2026-12-29",
+   "text": "Declaration week. Charlie Becker and Nick Marsh (26 to 23) declared, Drew Mestemaker moves to the No. 1 projected pick, and Tennessee RB DeSean Bishop was added after declaring. Risers: Brendan Sorsby (120 to 60), Ryan Wingo (70 to 55), Arch Manning (50 to 35), Chambliss (36 to 28) and Austin Simmons (9 to 4); fallers: Jamari Johnson (26 to 40), Kewan Lacy (50 to 65), Ryan Coleman-Williams (38 to 50), Luke Reynolds (30 to 38) and KJ Duff (32 to 40)."
+  },
   {
    "date": "2026-12-22",
    "text": "CFP first-round week. Risers: Ryan Wingo (85 to 70) after a three-TD playoff game, Junior Sherrill (75 to 60), Deuce Alexander (80 to 65), Willie Rodriguez (110 to 90), LJ Martin (80 to 70) and Austin Simmons (12 to 9). Fallers: Cam Coleman (45 to 55), Ryan Coleman-Williams (30 to 38), Trey'Dez Green (22 to 28), Nick Marsh (22 to 26, quiet game in Indiana's CFP loss), Darian Mensah (12 to 15) and Ben Brahmer (returning to Penn State). Added declared prospects TE Andrew Rappleyea, WR Tre Richardson and QB Brendan Sorsby."
@@ -35,7 +39,7 @@
    "school": "Ohio State",
    "ht": "6-4",
    "wt": 222,
-   "pick": 1,
+   "pick": 2,
    "prod": 99,
    "note": "Won the 2026 Heisman Trophy (Dec. 12) by a wide margin after 94 catches, 1,572 yards and a Big Ten-record 20 TD."
   },
@@ -47,8 +51,8 @@
    "ht": "6-4",
    "wt": 207,
    "pick": 8,
-   "prod": 90,
-   "note": "Set Indiana's single-season receiving record (about 73 catches, 1,409 yards, 15 TD), including 6-116-1 in the CFP loss at BYU; has not announced a draft decision."
+   "prod": 92,
+   "note": "Declared Dec. 23, giving up two years of eligibility after a school-record 1,509 receiving yards (third in FBS) with 73 catches and 15 TD."
   },
   {
    "id": "nmarsh",
@@ -57,9 +61,9 @@
    "school": "Indiana",
    "ht": "6-3",
    "wt": 203,
-   "pick": 26,
+   "pick": 23,
    "prod": 74,
-   "note": "2026: 49 catches, 858 yards, 10 TD, but just one 3-yard catch and a sideline scuffle with his QB in the CFP loss to BYU; still undecided on the draft."
+   "note": "Declared Dec. 26 after a second-team All-Big Ten season (50 catches, 861 yards, 10 TD); back in the low 20s in late-December mocks."
   },
   {
    "id": "ccoleman",
@@ -68,7 +72,7 @@
    "school": "Texas",
    "ht": "6-3",
    "wt": 204,
-   "pick": 55,
+   "pick": 60,
    "prod": 66,
    "note": "Career-low 30 catches, 478 yards, 8 TD while playing through a shoulder injury; undecided between the draft and the transfer portal."
   },
@@ -79,9 +83,9 @@
    "school": "LSU",
    "ht": "6-2",
    "wt": 202,
-   "pick": 20,
+   "pick": 22,
    "prod": 72,
-   "note": "2026: 61 catches, 925 yards, 9 TD; WR3-WR4 on most position boards, though a return to LSU has not been ruled out."
+   "note": "2026: 61 catches, 925 yards, 9 TD; widely expected to declare but has not announced, and mocks range from the mid-teens to the early 30s."
   },
   {
    "id": "rharris",
@@ -92,7 +96,7 @@
    "wt": 217,
    "pick": 20,
    "prod": 84,
-   "note": "2026: 82 catches, 1,332 yards, 13 TD; now WR3 on several boards and in mid-first-round mocks."
+   "note": "2026: 82 catches, 1,332 yards, 13 TD; sat out the Independence Bowl to prepare for the draft after reports he would declare."
   },
   {
    "id": "kjduff",
@@ -101,7 +105,7 @@
    "school": "Rutgers",
    "ht": "6-6",
    "wt": 225,
-   "pick": 32,
+   "pick": 40,
    "prod": 76,
    "note": "Had 45 catches, 774 yards, 9 TD in eight games before high ankle surgery; expected back for pre-draft work in January."
   },
@@ -112,7 +116,7 @@
    "school": "Oklahoma State",
    "ht": "6-0",
    "wt": 195,
-   "pick": 38,
+   "pick": 45,
    "prod": 84,
    "note": "North Texas transfer now showing up as a late-first to second-round pick in recent mocks."
   },
@@ -123,7 +127,7 @@
    "school": "Alabama",
    "ht": "6-0",
    "wt": 184,
-   "pick": 38,
+   "pick": 50,
    "prod": 72,
    "note": "Formerly Ryan Williams. Officially declared Dec. 14 after three Alabama seasons (135 catches, 2,118 yards, 17 TD); drops keep his range wide, from late first to Day 3 in recent mocks."
   },
@@ -134,7 +138,7 @@
    "school": "Houston",
    "ht": "",
    "wt": null,
-   "pick": 45,
+   "pick": 50,
    "prod": 74,
    "note": "Had 59 catches, 906 yards and 10 TD in his first Houston season (2025); now showing up in late-first and second-round mocks."
   },
@@ -145,7 +149,7 @@
    "school": "Ole Miss",
    "ht": "6-0",
    "wt": 180,
-   "pick": 65,
+   "pick": 60,
    "prod": 68,
    "note": "Big-play Wake Forest transfer now projected around the late second round."
   },
@@ -178,9 +182,9 @@
    "school": "Texas",
    "ht": "6-2",
    "wt": 214,
-   "pick": 70,
+   "pick": 55,
    "prod": 70,
-   "note": "Had 7 catches, 105 yards and 3 TD in Texas's 44-18 CFP first-round win over Boise State; reported to be likely to enter the draft."
+   "note": "Had 7 catches, 105 yards and 3 TD in Texas's CFP first-round win over Boise State; reported likely to enter the draft and now showing up as a second-round pick."
   },
   {
    "id": "esingleton",
@@ -200,9 +204,9 @@
    "school": "Florida",
    "ht": "6-1",
    "wt": 228,
-   "pick": 20,
+   "pick": 25,
    "prod": 89,
-   "note": "2026: 1,058 rushing yards and 17 TD; the consensus RB1 and the only back in most first-round mocks."
+   "note": "2026: 1,058 rushing yards and 17 TD; still the consensus RB1, but projected in the 20-30 range in late-December mocks."
   },
   {
    "id": "klacy",
@@ -211,9 +215,9 @@
    "school": "Ole Miss",
    "ht": "",
    "wt": null,
-   "pick": 50,
+   "pick": 65,
    "prod": 80,
-   "note": "Had season-ending shoulder surgery in November after six games (388 yards, 5 TD). Led FBS with 24 rushing TD in 2025."
+   "note": "Had season-ending shoulder surgery in November after six games (388 yards, 5 TD). Led FBS with 24 rushing TD in 2025; now projected around the third round."
   },
   {
    "id": "ahardy",
@@ -246,7 +250,7 @@
    "wt": 205,
    "pick": 85,
    "prod": 74,
-   "note": "Washington State transfer; 6.6 yards per carry in 2025."
+   "note": "Said at Fiesta Bowl media day (Dec. 29) he is entering the 2027 draft; 2026: 802 rushing yards and 9 TD plus 313 receiving yards and 6 TD despite foot and heel injuries."
   },
   {
    "id": "ljmartin",
@@ -332,7 +336,7 @@
    "school": "Oklahoma State",
    "ht": "6-3",
    "wt": 215,
-   "pick": 2,
+   "pick": 1,
    "prod": 92,
    "note": "Declared Dec. 12 and is skipping the Pop-Tarts Bowl; led the Big 12 with 3,926 yards and 34 TD (11 INT). The first QB in most mid-December mocks and position boards."
   },
@@ -345,7 +349,7 @@
    "wt": 210,
    "pick": 5,
    "prod": 86,
-   "note": "2,966 yards, 27 TD, 4 INT in an 11-1 regular season; still undecided but widely expected to turn pro. Notre Dame plays Iowa in the Cotton Bowl quarterfinal on Jan. 1."
+   "note": "2,966 yards, 27 TD, 4 INT in an 11-1 regular season; reported to be waiting until Notre Dame's playoff run ends to decide. Plays Iowa in the Cotton Bowl quarterfinal on Jan. 1."
   },
   {
    "id": "dmensah",
@@ -354,9 +358,9 @@
    "school": "Miami",
    "ht": "6-3",
    "wt": 205,
-   "pick": 15,
+   "pick": 17,
    "prod": 93,
-   "note": "Heisman finalist; completed 41 passes and ran for a TD in Miami's 35-33 double-overtime CFP win over Texas Tech. Signed with an agency but has not declared; most boards now have him as QB3 or QB4."
+   "note": "Leads FBS with 4,330 passing yards and 38 TD (4 INT) through 14 games; still undecided, with Miami reportedly ready to pay enough to keep him. Plays Utah in the Fiesta Bowl quarterfinal on Dec. 30."
   },
   {
    "id": "dmoore",
@@ -387,9 +391,9 @@
    "school": "Ole Miss",
    "ht": "6-0",
    "wt": 208,
-   "pick": 36,
+   "pick": 28,
    "prod": 80,
-   "note": "2026: 3,090 yards, 26 TD, 9 INT. Late-first to early-second-round range in recent mocks; size and age (25 in August 2027) are the main knocks."
+   "note": "2026: 3,090 yards, 26 TD, 9 INT; now a late-first-round pick in most late-December mocks. Size and age (25 in August 2027) are the main knocks."
   },
   {
    "id": "amanning",
@@ -398,9 +402,9 @@
    "school": "Texas",
    "ht": "6-4",
    "wt": 222,
-   "pick": 50,
+   "pick": 35,
    "prod": 74,
-   "note": "2026: 2,822 yards, 23 TD, 12 INT plus 5 rushing TD; threw three TD passes in a CFP first-round win over Boise State. Undecided, and an ESPN poll of NFL scouts split 8-7 on whether he is a first-rounder."
+   "note": "2026: 2,822 yards, 23 TD, 12 INT plus 5 rushing TD; still undecided, with reports saying all options are open. Back in the late first round of two late-December mocks. Texas plays Wake Forest in the Rose Bowl on Jan. 1."
   },
   {
    "id": "jsayin",
@@ -420,9 +424,9 @@
    "school": "Missouri",
    "ht": "6-4",
    "wt": 220,
-   "pick": 9,
+   "pick": 4,
    "prod": 80,
-   "note": "Declared in early December and is skipping the Texas Bowl; 3,078 yards, 28 TD, 6 INT. Now a top-10 pick in several mid-December mocks despite only 14 career starts."
+   "note": "Declared Dec. 7 and is skipping the Texas Bowl; 3,078 yards, 28 TD, 6 INT. Now a top-6 pick in most late-December mocks despite only 14 career starts."
   },
   {
    "id": "jmaiava",
@@ -453,9 +457,9 @@
    "school": "Oregon",
    "ht": "6-5",
    "wt": 257,
-   "pick": 26,
+   "pick": 40,
    "prod": 74,
-   "note": "2026: 39 catches, 458 yards, 4 TD in 10 games; TE1 for all three ESPN analysts but has not announced a decision."
+   "note": "2026: 39 catches, 458 yards, 4 TD in 10 games; still undecided, and now ranging from the late first to the early second round in mocks."
   },
   {
    "id": "lreynolds",
@@ -464,9 +468,9 @@
    "school": "Virginia Tech",
    "ht": "6-4",
    "wt": 250,
-   "pick": 30,
+   "pick": 38,
    "prod": 74,
-   "note": "Led the nation in TE targets (97) with 75 catches, 718 yards and 7 TD; now in some first-round mocks."
+   "note": "Led the nation in TE targets (97) with 75 catches, 718 yards and 7 TD; Virginia Tech lost the Military Bowl to Army. Mocks range from the early 30s to the mid-50s."
   },
   {
    "id": "tcarter",
@@ -486,7 +490,7 @@
    "school": "Kentucky",
    "ht": "6-4",
    "wt": 249,
-   "pick": 90,
+   "pick": 85,
    "prod": 64,
    "note": "No drops on 29 career catchable targets; now TE3-TE5 on ESPN's boards and a third-round pick in recent mocks."
   },
@@ -597,12 +601,26 @@
    "school": "Texas Tech",
    "ht": "6-3",
    "wt": 235,
-   "pick": 120,
+   "pick": 60,
    "prod": 66,
    "ath": null,
    "age": null,
    "land": null,
-   "note": "Committed to the 2027 draft in June after sitting out the 2026 season for off-field reasons; last played at Cincinnati in 2025."
+   "note": "Committed to the 2027 draft in June after sitting out 2026 for off-field reasons; last played at Cincinnati in 2025. Now named among the draft's QB options in NFL coverage and a second-round pick in one recent mock."
+  },
+  {
+   "id": "dbishop",
+   "name": "DeSean Bishop",
+   "pos": "RB",
+   "school": "Tennessee",
+   "ht": "",
+   "wt": null,
+   "pick": 130,
+   "prod": 78,
+   "ath": null,
+   "age": null,
+   "land": null,
+   "note": "Former walk-on who declared Dec. 29 after his best season: 1,234 rushing yards, 13 TD and 4.9 yards per carry."
   }
  ]
 }
